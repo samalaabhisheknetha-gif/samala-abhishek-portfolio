@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SQL Validation Case Note — 90 Hours Saved per Quarter | Samala Abhishek</title>
+  <meta name="description" content="How validated SQL reporting datasets and automation saved 90 hours per quarter, with checks that keep weekly reporting trustworthy instead of black-box fast.">
+  <link rel="canonical" href="https://samalaabhisheknetha-gif.github.io/samala-abhishek-portfolio/cases/sql-validation/">
+  <meta property="og:title" content="SQL Validation Case Note — 90 Hours Saved per Quarter | Samala Abhishek">
+  <meta property="og:description" content="How validated SQL reporting datasets and automation saved 90 hours per quarter, with checks that keep weekly reporting trustworthy instead of black-box fast.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="SQL Validation Case Note — 90 Hours Saved per Quarter | Samala Abhishek">
+  <meta name="twitter:description" content="How validated SQL reporting datasets and automation saved 90 hours per quarter, with checks that keep weekly reporting trustworthy instead of black-box fast.">
+  <link rel="stylesheet" href="../../w1-style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../../" class="nav-link">Home</a>
+      <a href="../../wbr-truth/" class="nav-link">WBR Truth Check</a>
+      <a href="../../working-with-me/" class="nav-link">Working With Me</a>
+      <a href="../../audit/" class="nav-link">Request Audit</a>
+      <a href="../../checklist/" class="nav-link">8-Gate Checklist</a>
+      <a href="../../cases/sql-validation/" class="nav-link" aria-current="page">SQL Validation</a>
+      <a href="../../cases/rca-complaints/" class="nav-link">RCA Complaints</a>
+      <a href="../../cases/allocation-flag/" class="nav-link">Allocation Flag</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Case note · SQL validation · Reporting automation</p>
+        <h1>Automation is useful only when the numbers still reconcile</h1>
+        <p class="subhead">Manual pulls and copy-paste reporting eat analyst time and create quiet errors. I use SQL for reporting datasets, extraction, validation and automation, with AI-assisted structuring to deliver faster and maintain quality — then I check the output before anyone trusts it.</p>
+        <div class="hero-ctas">
+          <a href="../../audit/" class="btn btn-primary">Audit one slow weekly report</a>
+          <a href="../../working-with-me/" class="btn btn-secondary">See how working with me works</a>
+        </div>
+        <p class="trust-line">Anonymized sample only · No production credentials · Sample audits capped at 2 per week</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <h2>The problem: fast pulls, slow trust</h2>
+        <p>A weekly report can be "automated" and still be wrong. If the cutoff differs by source, duplicates slip in, a join multiplies rows, or a definition changes without disclosure, the team saves minutes and loses the meeting.</p>
+        <p>The goal is not a black-box script. The goal is a repeatable reporting dataset with validation checks a stakeholder can understand.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Before → after workflow</h2>
+        <div class="before-after">
+          <div>
+            <h4>Before</h4>
+            <ul>
+              <li>Manual exports from multiple sources.</li>
+              <li>Copy-paste into Sheets/Excel.</li>
+              <li>Totals checked late, after charts are already built.</li>
+              <li>Definition drift discovered during the review meeting.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>After</h4>
+            <ul>
+              <li>One validated reporting dataset for the review window.</li>
+              <li>Row-count, duplicate, null-key and total reconciliation checks.</li>
+              <li>Clear cutoff and definition notes attached to the output.</li>
+              <li>Exceptions flagged before Slide 1 is prepared.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="caption">Illustrative sample data — anonymized pattern, not client data. No client schema is shown.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What I check before automation is trusted</h2>
+        <ul>
+          <li>Cutoff timestamp is consistent across sources.</li>
+          <li>Row counts reconcile before and after joins/filters.</li>
+          <li>Duplicate and null keys are counted and explained.</li>
+          <li>Totals match the source or the difference is documented.</li>
+          <li>Prior-period comparison uses the same definitions, or the change is disclosed.</li>
+          <li>Output can be traced back to the reporting question it answers.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>How AI fits, honestly</h2>
+        <p>I know how to do the SQL work. I use AI for structuring, drafting and checking patterns faster, then I validate the logic, totals and business meaning myself. AI does not own the cutoff, the definition or the final number.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Proof, kept separate</h2>
+        <div class="proof-badges">
+          <div class="proof-badge">SQL automation: 90 hours saved per quarter.</div>
+        </div>
+        <p class="proof-note">Use this as a separate badge. Do not combine it with other results.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What this is not</h2>
+        <p>This is not a claim of warehouse architecture, dbt/Snowflake engineering or deep data-platform design. It is reporting-focused SQL: datasets, extraction, validation and automation that make weekly and monthly reviews faster and safer to trust.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Have one report that takes too long to assemble?</h2>
+        <p>Send an anonymized export, redacted screenshot or header schema for one slow weekly report. I will return a 1-page diagnostic showing where time is leaking, where validation is missing and one quick fix you can keep.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="final-cta">
+          <a href="../../audit/" class="btn btn-primary">Request one of this week's 2 audit slots</a>
+        </div>
+        <div class="final-links">
+          <a href="../../checklist/" class="btn btn-secondary">Use the 8-gate checklist</a>
+          <a href="https://www.linkedin.com/in/samala-abhishek-98b8b1271/" target="_blank" rel="noopener" class="btn btn-plain">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Visible Q&A</h2>
+        <div class="visible-qa">
+          <details>
+            <summary><strong>Q: Do you need production database access?</strong></summary>
+            <p>A: No. For the sample audit, an anonymized export, redacted screenshot or header schema is enough. Never send passwords, API keys or customer PII.</p>
+          </details>
+        </div>
+        <div class="visible-qa">
+          <details>
+            <summary><strong>Q: Do you claim deep SQL architecture expertise?</strong></summary>
+            <p>A: No. My strength is SQL for reporting datasets, extraction, validation and automation, with AI-assisted structuring. If a request needs warehouse or data-platform architecture, I will say so clearly.</p>
+          </details>
+        </div>
+        <div class="visible-qa">
+          <details>
+            <summary><strong>Q: Can this work with Sheets or Excel outputs?</strong></summary>
+            <p>A: Yes. The validated dataset can feed Google Sheets or Excel reporting packs, trackers and stakeholder reviews.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Samala Abhishek — Business Analyst / Reporting Specialist</p>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/samala-abhishek-98b8b1271/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://contra.com/samala_abhishek_x0kcgthw" target="_blank" rel="noopener">Contra</a></li>
+        <li><a href="https://samalaabhisheknetha-gif.github.io/samala-abhishek-portfolio/" target="_blank" rel="noopener">Portfolio</a></li>
+        <li><a href="https://calendar.app.google/UDowFsGBPwhoK6UB6" target="_blank" rel="noopener">Booking</a></li>
+      </ul>
+      <p class="disclaimer">Illustrative sample data — anonymized pattern, not client data. Proof badges kept separate; no blended result claim.</p>
+    </div>
+  </footer>
+</body>
+</html>
